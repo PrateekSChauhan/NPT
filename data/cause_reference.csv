@@ -1,0 +1,47 @@
+Cause Category,Cause Detail,Typical Duration Range,Primary Responsible Party
+Equipment Failure,BHA Failure,2 – 18 hours,Service Contractor / Rig Contractor
+,Top Drive Malfunction,,
+,Pump Breakdown,,
+,MWD/LWD Failure,,
+,Casing Tong Failure,,
+,Drawworks Issue,,
+,Rotary Table Failure,,
+,Generator Breakdown,,
+,BOP Leak,,
+,Hook/Block Failure,,
+Formation/Geological,Stuck Pipe,3 – 24 hours,ONGC Subsurface Team
+,Lost Circulation,,
+,Wellbore Instability,,
+,H2S Influx,,
+,Kick/Well Control Event,,
+,Formation Damage,,
+,Tight Hole,,
+,Wash-Out,,
+Weather/Environment,High Wind Speed (>25 knots),4 – 72 hours,Metocean / Operations
+,Heavy Swell (>3m),,
+,Low Visibility/Fog,,
+,Lightning Stand-Down,,
+,Monsoon Operations Halt,,
+,Cyclone Warning Stand-Down,,
+HR/Crew,Crew Change Delay,1 – 8 hours,HR / Contractor HR
+,Crew Shortage,,
+,HSE Training Stand-Down,,
+,Crew Sickness,,
+,Shift Handover Delay,,
+,Competency Issue,,
+Logistics/Supply,Drill Bit Delivery Delay,2 – 36 hours,Supply Chain / Contractor
+,Casing Delivery Delay,,
+,Chemical Supply Delay,,
+,Completion Equipment Delay,,
+,Vessel Non-Availability,,
+,Cement Shortage,,
+Well Control,BOP Test Failure,4 – 48 hours,ONGC Well Control Team
+,Kick Observation & Shut-In,,
+,Flow Check,,
+,Well Kill Operation,,
+,Barrier Integrity Test,,
+Third Party/Regulatory,DGMS Inspection,1 – 12 hours,Regulatory / DGMS
+,Environmental Audit,,
+,Third Party Certification,,
+,Coast Guard Inspection,,
+,Waiting on Regulatory Approval,,

@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+._*
+
+# Editor cruft
+*.swp
+*.swo
+*~
+.idea/
+
+# Excel lock files (created when a workbook is open)
+~$*.xlsx
+~$*.xls
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node (only used by the test harness)
+node_modules/
